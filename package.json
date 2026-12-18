@@ -8,7 +8,8 @@
     "start": "node server/index.js",
     "build": "vite build",
     "dev": "vite",
-    "seed": "node server/seed.js"
+    "seed": "node server/seed.js",
+    "test:api": "node --test server/integration.js"
   },
   "keywords": [],
   "author": "",
